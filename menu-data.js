@@ -4,7 +4,7 @@ const menuData = {
         "items": [
             { "name": "Kienyeji Chicken", "price": "2,000.00" },
             { "name": "BBQ Chicken", "price": "1,500.00" },
-            { "name": "Grilled Chicken (1/4)", "price": "500.00" },
+            { "name": "Grilled Chicken (1/4)", "price": "600.00" },
             { "name": "Grilled Chicken (1/2)", "price": "900.00" },
             { "name": "Kienyeji Chicken (1/2)", "price": "1,100.00" },
             { "name": "Nyama Choma 1kg", "price": "1,500.00" },
@@ -43,7 +43,7 @@ const menuData = {
             },
             {
                 "name": "Matfam Organic Platter (Kienyeji)",
-                "price": "5,000.00",
+                "price": "5,500.00",
                 "description": [
                     "Full Kienyeji",
                     "Mutton 1kg Dry Fry",
